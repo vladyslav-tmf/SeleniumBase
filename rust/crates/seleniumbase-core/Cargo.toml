@@ -1,0 +1,10 @@
+[package]
+name = "seleniumbase-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+async-trait.workspace = true
+fantoccini.workspace = true
+thiserror.workspace = true
+tokio = { workspace = true, features = ["time"] }

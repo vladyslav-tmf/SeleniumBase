@@ -198,3 +198,12 @@ assets
 temp
 temp_*/
 node_modules
+
+# Firecrawl output
+.firecrawl/
+
+# Specs and plans (local only)
+.docs/
+
+# Rust build artifacts
+rust/target/

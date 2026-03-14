@@ -1,0 +1,9 @@
+[package]
+name = "seleniumbase-driver"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+seleniumbase-core = { path = "../seleniumbase-core" }
+thiserror.workspace = true
+which.workspace = true

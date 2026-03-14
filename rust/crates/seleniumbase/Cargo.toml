@@ -1,0 +1,13 @@
+[package]
+name = "seleniumbase"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+seleniumbase-core = { path = "../seleniumbase-core" }
+seleniumbase-driver = { path = "../seleniumbase-driver" }
+tokio = { workspace = true, features = ["full"] }
+serde_json.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["full"] }
